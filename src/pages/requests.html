@@ -1,0 +1,104 @@
+<!--META {"title": "الطلبات الواردة", "nav": "requests", "crumbs": [["الطلبات الواردة", "requests.html"]]}-->
+      <div class="tz-page-head">
+        <div>
+          <h1 class="tz-h1">الطلبات الواردة</h1>
+          <p>طلبات تسعير من عملاء طلبوا منتجات موجودة في كتالوجك. هوية العميل تبقى محجوبة حتى تتم الموافقة على مشاركة معلومات التواصل.</p>
+        </div>
+      </div>
+
+      <section class="tz-panel tz-ftabs">
+        <!-- Working tabs (CSS only). BACKEND: counts come from the server; can switch to ?status= filtering. -->
+        <input class="tz-f" type="radio" name="f" id="f0" checked>
+        <input class="tz-f" type="radio" name="f" id="f1">
+        <input class="tz-f" type="radio" name="f" id="f2">
+        <input class="tz-f" type="radio" name="f" id="f3">
+        <input class="tz-f" type="radio" name="f" id="f4">
+        <div class="tz-ftabs-nav" role="tablist" aria-label="حالة الطلب">
+          <label for="f0">الكل <span class="tz-count">7</span></label>
+          <label for="f1">جديدة <span class="tz-count">2</span></label>
+          <label for="f2">بانتظار ردك <span class="tz-count">1</span></label>
+          <label for="f3">قيد النقاش <span class="tz-count">2</span></label>
+          <label for="f4">مكتملة ومغلقة <span class="tz-count">2</span></label>
+        </div>
+        <form class="tz-toolbar" action="requests.html" method="get">
+          <label class="tz-field-search"><span class="visually-hidden">بحث</span><i class="bi bi-search" aria-hidden="true"></i><input class="tz-input" type="search" name="q" placeholder="رقم الطلب أو اسم المنتج"></label>
+          <select class="tz-select" name="product" aria-label="المنتج"><option>كل المنتجات</option><option>كابل نحاس 4×16 مم</option><option>أنبوب PVC 4 إنش</option><option>كشاف LED 150 واط</option></select>
+          <label class="d-flex align-items-center gap-2 tz-small tz-muted">من <input class="tz-input" type="date" name="from" value="2026-11-01"></label>
+          <label class="d-flex align-items-center gap-2 tz-small tz-muted">إلى <input class="tz-input" type="date" name="to" value="2026-11-29"></label>
+          <button class="tz-btn tz-btn-secondary" type="submit">تطبيق</button>
+        </form>
+        <div class="tz-table-wrap tz-fbody">
+          <table class="tz-table is-stack">
+            <thead><tr><th>الطلب</th><th>العميل</th><th class="is-num">البنود</th><th>المرحلة</th><th>الحالة</th><th>آخر تحديث</th><th><span class="visually-hidden">إجراء</span></th></tr></thead>
+            <tbody>
+              <tr class="tz-unread" data-f="1">
+                <td class="is-main"><a class="tz-row-link" href="request-details.html">حديد تسليح 12 مم وأسلاك ربط<span class="tz-row-sub">TR-24107 · الرياض</span></a></td>
+                <td data-label="العميل"><span class="tz-masked">ع-9024</span></td>
+                <td data-label="البنود" class="is-num">2</td>
+                <td data-label="المرحلة">لم تبدأ المحادثة</td>
+                <td data-label="الحالة"><span class="tz-chip tz-chip-new">جديد</span></td>
+                <td data-label="آخر تحديث" class="tz-small tz-muted">منذ ساعتين</td>
+                <td class="tz-acts-cell"><span class="tz-acts"><a class="tz-act" href="request-details.html" aria-label="عرض التفاصيل"><i class="bi bi-eye" aria-hidden="true"></i></a><span class="tz-act is-disabled" tabindex="0" role="img" aria-label="تبدأ المحادثة عند فتح الطلب والرد على العميل"><i class="bi bi-chat-dots" aria-hidden="true"></i></span></span></td>
+              </tr>
+              <tr class="tz-unread" data-f="1">
+                <td class="is-main"><a class="tz-row-link" href="request-details.html">كشافات LED لملعب مدرسي<span class="tz-row-sub">TR-24110 · الطائف</span></a></td>
+                <td data-label="العميل"><span class="tz-masked">ع-8840</span></td>
+                <td data-label="البنود" class="is-num">2</td>
+                <td data-label="المرحلة">لم تبدأ المحادثة</td>
+                <td data-label="الحالة"><span class="tz-chip tz-chip-new">جديد</span></td>
+                <td data-label="آخر تحديث" class="tz-small tz-muted">منذ 40 دقيقة</td>
+                <td class="tz-acts-cell"><span class="tz-acts"><a class="tz-act" href="request-details.html" aria-label="عرض التفاصيل"><i class="bi bi-eye" aria-hidden="true"></i></a><span class="tz-act is-disabled" tabindex="0" role="img" aria-label="تبدأ المحادثة عند فتح الطلب والرد على العميل"><i class="bi bi-chat-dots" aria-hidden="true"></i></span></span></td>
+              </tr>
+              <tr class="tz-unread" data-f="2">
+                <td class="is-main"><a class="tz-row-link" href="request-details.html">كابلات نحاس وأنابيب PVC<span class="tz-row-sub">TR-24081 · جدة</span></a></td>
+                <td data-label="العميل"><span class="tz-masked">ع-7731</span></td>
+                <td data-label="البنود" class="is-num">5</td>
+                <td data-label="المرحلة">1 — التعارف ومناقشة المنتج</td>
+                <td data-label="الحالة"><span class="tz-chip tz-chip-wait">بانتظار موافقتك</span></td>
+                <td data-label="آخر تحديث" class="tz-small tz-muted">منذ 4 ساعات</td>
+                <td class="tz-acts-cell"><span class="tz-acts"><a class="tz-act" href="request-details.html" aria-label="عرض التفاصيل"><i class="bi bi-eye" aria-hidden="true"></i></a><a class="tz-act" href="conversation-24081-s1-incoming.html" aria-label="فتح المحادثة"><i class="bi bi-chat-dots" aria-hidden="true"></i><span class="tz-act-dot" aria-hidden="true"></span></a></span></td>
+              </tr>
+              <tr data-f="3">
+                <td class="is-main"><a class="tz-row-link" href="request-details.html">إنارة LED للمستودعات<span class="tz-row-sub">TR-24052 · الدمام</span></a></td>
+                <td data-label="العميل"><span class="tz-masked">ع-3118</span></td>
+                <td data-label="البنود" class="is-num">3</td>
+                <td data-label="المرحلة">1 — التعارف ومناقشة المنتج</td>
+                <td data-label="الحالة"><span class="tz-chip tz-chip-work">قيد النقاش</span></td>
+                <td data-label="آخر تحديث" class="tz-small tz-muted">أمس 8:40م</td>
+                <td class="tz-acts-cell"><span class="tz-acts"><a class="tz-act" href="request-details.html" aria-label="عرض التفاصيل"><i class="bi bi-eye" aria-hidden="true"></i></a><a class="tz-act" href="conversation-24052.html" aria-label="فتح المحادثة"><i class="bi bi-chat-dots" aria-hidden="true"></i></a></span></td>
+              </tr>
+              <tr data-f="3">
+                <td class="is-main"><a class="tz-row-link" href="request-details.html">مفاتيح ومقابس لفيلا سكنية<span class="tz-row-sub">TR-24031 · الرياض</span></a></td>
+                <td data-label="العميل"><span class="tz-masked">ع-6209</span></td>
+                <td data-label="البنود" class="is-num">8</td>
+                <td data-label="المرحلة">2 — تأكيد الاتفاق والتعهد</td>
+                <td data-label="الحالة"><span class="tz-chip tz-chip-work">بانتظار العميل</span></td>
+                <td data-label="آخر تحديث" class="tz-small tz-muted">27 نوفمبر</td>
+                <td class="tz-acts-cell"><span class="tz-acts"><a class="tz-act" href="request-details.html" aria-label="عرض التفاصيل"><i class="bi bi-eye" aria-hidden="true"></i></a><a class="tz-act" href="conversation-24031.html" aria-label="فتح المحادثة"><i class="bi bi-chat-dots" aria-hidden="true"></i></a></span></td>
+              </tr>
+              <tr data-f="4">
+                <td class="is-main"><a class="tz-row-link" href="request-details.html">أسمنت بورتلاندي مقاوم<span class="tz-row-sub">TR-23990 · مكة المكرمة</span></a></td>
+                <td data-label="العميل">م***د ا***ي</td>
+                <td data-label="البنود" class="is-num">1</td>
+                <td data-label="المرحلة">3 — إتاحة معلومات التواصل</td>
+                <td data-label="الحالة"><span class="tz-chip tz-chip-ok">مكتمل — تمت مشاركة التواصل</span></td>
+                <td data-label="آخر تحديث" class="tz-small tz-muted">24 نوفمبر</td>
+                <td class="tz-acts-cell"><span class="tz-acts"><a class="tz-act" href="request-details.html" aria-label="عرض التفاصيل"><i class="bi bi-eye" aria-hidden="true"></i></a><a class="tz-act" href="conversation-23990.html" aria-label="فتح المحادثة"><i class="bi bi-chat-dots" aria-hidden="true"></i></a></span></td>
+              </tr>
+              <tr data-f="4">
+                <td class="is-main"><a class="tz-row-link" href="request-details.html">دهان خارجي لمجمع تجاري<span class="tz-row-sub">TR-23944 · الخبر</span></a></td>
+                <td data-label="العميل"><span class="tz-masked">ع-1487</span></td>
+                <td data-label="البنود" class="is-num">2</td>
+                <td data-label="المرحلة">1 — التعارف ومناقشة المنتج</td>
+                <td data-label="الحالة"><span class="tz-chip tz-chip-mute">مغلق</span></td>
+                <td data-label="آخر تحديث" class="tz-small tz-muted">19 نوفمبر</td>
+                <td class="tz-acts-cell"><span class="tz-acts"><a class="tz-act" href="request-details.html" aria-label="عرض التفاصيل"><i class="bi bi-eye" aria-hidden="true"></i></a><span class="tz-act is-disabled" tabindex="0" role="img" aria-label="لا توجد محادثة لطلب مغلق"><i class="bi bi-chat-dots" aria-hidden="true"></i></span></span></td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div class="tz-pager">
+          <span>عرض <span class="tz-fnote" data-f="0">7 طلبات</span><span class="tz-fnote" data-f="1">طلبين</span><span class="tz-fnote" data-f="2">طلب واحد</span><span class="tz-fnote" data-f="3">طلبين</span><span class="tz-fnote" data-f="4">طلبين</span></span>
+          <span class="tz-xs">بيانات توضيحية: العدد الفعلي والصفحات من الخادم</span>
+        </div>
+      </section>
